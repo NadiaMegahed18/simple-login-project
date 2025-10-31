@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>*login*</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/all.min.css" />
+  <link rel="stylesheet" href="./css/bootstrap.min.css" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <div class="main-container" id="mainContainer">
+    <div class="system-title" id="systemTitle">Smart Login System</div>
+    <div id="loginbox" class="form-box">
+      <input type="text" id="loginEmail" placeholder="Enter your email required">
+      <input type="password" id="loginPassword" placeholder="Enter your password required">
+      <p id="loginAlert" class="alert-message"></p>
+      <button id="loginBtn">Login</button>
+      <div class="switch-form-text">
+        Don't have an account? <a href="#" id="switchTosignup" class="switch-link">Sign Up</a>
+      </div>
+    </div>
+    <div id="signupbox" class="form-box hidden">
+      <input type="text" id="signupName" placeholder="Enter your name required">
+      <input type="text" id="signupEmail" placeholder="Enter your email required">
+      <input type="password" id="signupPassword" placeholder="Enter your password required">
+      <p id="signupAlert" class="alert-message"></p>
+      <button id="signupBtn">Sign Up</button>
+      <div class="switch-form-text">
+        Already have an account? <a href="#" id="switchTologin" class="switch-link">Sign In</a>
+      </div>
+    </div>
+  </div>
+  <!-- Home page -->
+  <div id="homePage" class="home-page hidden">
+    <div class="navbar">
+      <div class="logo">SMART LOGIN</div>
+      <button id="logoutBtn">Logout</button>
+    </div>
+    <h1 id="welcomeMessage">Welcome</h1>
+  </div>
+  <!-- END HOME PAGE -->
+
+  <script src="./js/bootstrap.bundle.min.js"></script>
+  <script src="./js/index.js"></script>
+</body>
+
+</html>

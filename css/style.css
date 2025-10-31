@@ -1,0 +1,165 @@
+ /* =================================================Global ======================================== */
+body {
+    background-color: #24353F !important;
+    overflow: hidden !important;
+    
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    min-height: 100vh !important;
+    margin: 0 !important;
+    font-family: 'Roboto', sans-serif !important;
+}
+
+/* =========================================Form Box (Login/Sign Up)====================================================== */
+.main-container {
+    padding: 40px;
+    background-color:#24353F; 
+    border-radius: 1px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5); 
+    text-align: center;
+    width:90%;
+    max-width:60%;
+    box-sizing: border-box; 
+    z-index: 10; 
+    position: relative; 
+}
+.system-title {
+    color:#1C7586;
+    margin-bottom: 20px;
+    font-weight:400;
+    font-size: 40px;
+}
+.form-box input {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 2px solid transparent;
+    border-radius: 4px;
+    border: 2px solid #5a5a5a;
+    background-color: transparent;
+    color: white;
+    box-sizing: border-box;
+    transition: border-bottom-color 0.3s;
+}
+.form-box input:focus {
+    outline: none;
+    border-color:#1C7586;
+}
+.form-box button {
+    padding: 10px;
+    width: 100%;
+    margin-top: 5px;
+    background-color: transparent;
+    color: #17a2bb;
+    border: 1px solid #17a2bb;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+.form-box button:hover {
+    background-color: #17a2bb;
+    color: white;
+}
+.alert-message {
+    color: red; 
+    font-size: 0.9em;
+    margin: 0.5rem 0 1.5rem 0;
+    font-weight: bold;
+}
+.switch-form-text {
+    color: white;
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 15px;
+}
+.switch-link {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+    position: relative;
+}
+.switch-link:after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background:white;
+    transition: width 0.3s ease;
+}
+.switch-link:hover:after {
+    width: 100%;
+}
+/* ===============================================Home Page Design=========================== ( Screen & Navbar)================================= */
+.home-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100vw; 
+    height: 100vh; 
+    background-color: #34495e; 
+    position: fixed; 
+    top: 0;
+    left: 0;
+    padding: 0; 
+    margin: 0;
+    z-index: 20; 
+}
+/* ==========================NAVBAR==================================== */
+.home-page .navbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px; 
+    background-color: #2c3e50; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.home-page .navbar .logo {
+    color: white;
+    font-size: 20px;
+}
+
+/*================================================================== Design welcome massage============================ */
+.home-page h1 {
+    color: #f2f2f2;
+    font-weight: bold;
+    text-align: center;
+    padding: 20px 40px;
+    background-color: rgba(255, 255, 255, 0.1); 
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    position: relative;
+}
+
+/*========================================================================design button logout ==============================================*/
+#logoutBtn {
+    background-color: transparent; 
+    color: white;
+    border: 1px solid black;
+    padding: 8px 15px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+    width: auto; 
+}
+
+#logoutBtn:hover {
+    background-color:#1C7586;
+    color:black;
+}
+/* ============================================================= */
+.hidden {
+    display: none !important;
+}
